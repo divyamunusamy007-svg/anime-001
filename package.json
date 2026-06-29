@@ -11,8 +11,7 @@
     "react-router-dom": "^6.30.4",
     "react-scripts": "5.0.1",
     "styled-components": "^5.3.11"
-  },
-  "scripts": {
+  },  "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
